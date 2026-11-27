@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 170" width="880" height="170" role="img" aria-labelledby="t">
+  <title id="t">End of document. The tabs, however, continue. Typeset in whichever serif your system had. Revised more often than the code. Please don't run git blame on this README.</title>
+  <style>
+    .s { font-family: 'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif; }
+    .n { animation: fade 1.4s ease 1s both; }
+    @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .n { animation: none; } }
+  </style>
+  <rect x=".5" y=".5" width="879" height="169" rx="14" fill="#17161B" stroke="#2A2733"/>
+  <text class="s" x="56" y="78" font-size="31" font-style="italic" fill="#EAE5DA">End of document.</text>
+  <text class="s n" x="294" y="78" font-size="31" font-style="italic" fill="#B3A3D4">The tabs, however, continue.</text>
+  <text class="s" x="56" y="116" font-size="16" fill="#9A96A6">Typeset in whichever serif your system had. Revised more often than the code.</text>
+  <text class="s" x="56" y="140" font-size="16" fill="#9A96A6">Please don’t run git blame on this README.</text>
+</svg>

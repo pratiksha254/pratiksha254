@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 352" width="880" height="352" role="img" aria-labelledby="t d">
+  <title id="t">Pratiksha Bhagat</title>
+  <desc id="d">A page from a textbook, annotated in the margins. Pratiksha Bhagat, she/her, Pune, back row by the window. Engineering student interested in how things work, why they stopped, and whether a model can be taught to say "I don't know". Margin notes: usually because I touched it; relatable; 31 tabs open, 1 relevant. A struck-through line reads "Currently paying attention to the lecture", with the note: no.</desc>
+  <style>
+    .s { font-family: 'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif; }
+    .n { animation: fade 1s ease both; }
+    .d1 { animation-delay: .8s; }
+    .d2 { animation-delay: 1.6s; }
+    .d3 { animation-delay: 2.4s; }
+    .d4 { animation-delay: 3.3s; }
+    .strike { stroke-dasharray: 360; animation: draw .7s ease-out 2.6s both; }
+    @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes draw { from { stroke-dashoffset: 360; } to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { .n, .strike { animation: none; } }
+  </style>
+
+  <rect x=".5" y=".5" width="879" height="351" rx="14" fill="#17161B" stroke="#2A2733"/>
+
+  <!-- running head -->
+  <text class="s" x="56" y="40" font-size="14" font-style="italic" fill="#86828F">Introduction to Everything, first edition</text>
+  <text class="s" x="824" y="40" font-size="14" font-style="italic" fill="#86828F" text-anchor="end">254</text>
+  <line x1="56" y1="54" x2="824" y2="54" stroke="#2A2733"/>
+
+  <!-- margin rule -->
+  <line x1="590" y1="76" x2="590" y2="326" stroke="#2E2B38"/>
+
+  <!-- printed text -->
+  <text class="s" x="56" y="146" font-size="58" fill="#EAE5DA" letter-spacing="-0.5">Pratiksha Bhagat</text>
+  <text class="s" x="56" y="182" font-size="19" font-style="italic" fill="#9A96A6">she/her, Pune, back row by the window</text>
+
+  <g class="s" font-size="18.5" fill="#D9D3C7">
+    <text x="56" y="236">Engineering student. Interested in how things work,</text>
+    <text x="56" y="262">why they stopped, and whether a model can be taught</text>
+    <text x="56" y="288">to say “I don’t know.”</text>
+  </g>
+
+  <text class="s" x="56" y="320" font-size="18" fill="#8F8B99" textLength="360" lengthAdjust="spacing">Currently paying attention to the lecture.</text>
+  <line class="strike" x1="56" y1="314" x2="416" y2="314" stroke="#B98A9C" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- margin notes -->
+  <g class="n d1">
+    <g fill="#25232D" stroke="#36323F">
+      <rect x="616.5" y="72.5" width="13" height="18" rx="3"/>
+      <rect x="632.5" y="72.5" width="13" height="18" rx="3"/>
+      <rect x="648.5" y="72.5" width="13" height="18" rx="3"/>
+      <rect x="664.5" y="72.5" width="13" height="18" rx="3"/>
+      <rect x="680.5" y="72.5" width="13" height="18" rx="3"/>
+      <rect x="696.5" y="72.5" width="13" height="18" rx="3"/>
+      <rect x="712.5" y="72.5" width="13" height="18" rx="3"/>
+      <rect x="728.5" y="72.5" width="13" height="18" rx="3"/>
+      <rect x="744.5" y="72.5" width="13" height="18" rx="3"/>
+      <rect x="760.5" y="72.5" width="13" height="18" rx="3"/>
+      <rect x="776.5" y="72.5" width="13" height="18" rx="3"/>
+      <rect x="792.5" y="72.5" width="13" height="18" rx="3"/>
+    </g>
+    <rect x="808" y="72" width="30" height="19" rx="3" fill="#B3A3D4"/>
+    <line x1="616" y1="91.5" x2="838" y2="91.5" stroke="#36323F"/>
+    <text class="s" x="616" y="120" font-size="17" font-style="italic" fill="#B3A3D4">31 open. 1 relevant.</text>
+  </g>
+  <text class="s n d2" x="616" y="262" font-size="17" font-style="italic" fill="#B3A3D4">usually because I touched it</text>
+  <text class="s n d3" x="616" y="288" font-size="17" font-style="italic" fill="#B3A3D4">relatable.</text>
+  <text class="s n d4" x="616" y="320" font-size="17" font-style="italic" fill="#B3A3D4">no.</text>
+</svg>

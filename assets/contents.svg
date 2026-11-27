@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 610" width="820" height="610" role="img" aria-labelledby="t d">
+  <title id="t">Contents</title>
+  <desc id="d">Tech stack, laid out as a table of contents. Languages: Python, C++, JavaScript, SQL. Frontend and Backend: HTML, CSS, React, FastAPI, Node.js. AI and ML: Machine Learning, Deep Learning, Scikit-learn, TensorFlow, OpenCV, LLMs, RAG. Data and Analytics: Pandas, NumPy, Power BI, Excel. Tools: Git, GitHub, Docker, VS Code.</desc>
+  <style>
+    .s { font-family: 'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif; }
+    .h { font-size: 26px; fill: #EAE5DA; }
+    .i { font-size: 17px; fill: #C9C3B7; }
+    .m { font-size: 15px; font-style: italic; fill: #B3A3D4; }
+    .r { stroke: #4A4656; stroke-width: 1.6; stroke-dasharray: 0.1 6; stroke-linecap: round; }
+  </style>
+
+  <rect x=".5" y=".5" width="819" height="609" rx="14" fill="#17161B" stroke="#2A2733"/>
+
+  <text class="s" x="52" y="74" font-size="38" font-style="italic" fill="#EAE5DA">Contents</text>
+  <text class="s m" x="768" y="72" text-anchor="end">No progress bars. Nobody is 80% of Python.</text>
+  <line class="r" x1="52" y1="100" x2="768" y2="100"/>
+
+  <text class="s h" x="52" y="152">Languages</text>
+  <text class="s m" x="768" y="150" text-anchor="end">C++ taught me fear. Python forgave me.</text>
+  <text class="s i" x="52" y="184">Python, C++, JavaScript, SQL</text>
+  <line class="r" x1="52" y1="206" x2="768" y2="206"/>
+
+  <text class="s h" x="52" y="244">Frontend &amp; Backend</text>
+  <text class="s m" x="768" y="242" text-anchor="end">pretty on the outside, load-bearing on the inside</text>
+  <text class="s i" x="52" y="276">HTML, CSS, React, FastAPI, Node.js</text>
+  <line class="r" x1="52" y1="298" x2="768" y2="298"/>
+
+  <text class="s h" x="52" y="336">AI / ML</text>
+  <text class="s m" x="768" y="334" text-anchor="end">still amazed it works, still checking why</text>
+  <text class="s i" x="52" y="368">Machine Learning, Deep Learning, Scikit-learn, TensorFlow, OpenCV, LLMs, RAG</text>
+  <line class="r" x1="52" y1="390" x2="768" y2="390"/>
+
+  <text class="s h" x="52" y="428">Data &amp; Analytics</text>
+  <text class="s m" x="768" y="426" text-anchor="end">yes, Excel counts</text>
+  <text class="s i" x="52" y="460">Pandas, NumPy, Power BI, Excel</text>
+  <line class="r" x1="52" y1="482" x2="768" y2="482"/>
+
+  <text class="s h" x="52" y="520">Tools</text>
+  <text class="s m" x="768" y="518" text-anchor="end">git blame, mostly pointing at myself</text>
+  <text class="s i" x="52" y="552">Git, GitHub, Docker, VS Code</text>
+
+  <text class="s" x="768" y="586" font-size="14" font-style="italic" fill="#86828F" text-anchor="end">255</text>
+</svg>
