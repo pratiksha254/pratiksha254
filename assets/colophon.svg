@@ -10,5 +10,4 @@
   <text class="s" x="56" y="78" font-size="31" font-style="italic" fill="#EAE5DA">End of document.</text>
   <text class="s n" x="294" y="78" font-size="31" font-style="italic" fill="#B3A3D4">The tabs, however, continue.</text>
   <text class="s" x="56" y="116" font-size="16" fill="#9A96A6">Typeset in whichever serif your system had. Revised more often than the code.</text>
-  <text class="s" x="56" y="140" font-size="16" fill="#9A96A6">Please don’t run git blame on this README.</text>
 </svg>
