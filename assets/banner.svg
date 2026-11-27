@@ -26,7 +26,7 @@
 
   <!-- printed text -->
   <text class="s" x="56" y="146" font-size="58" fill="#EAE5DA" letter-spacing="-0.5">Pratiksha Bhagat</text>
-  <text class="s" x="56" y="182" font-size="19" font-style="italic" fill="#9A96A6">she/her, Pune, back row by the window</text>
+  <text class="s" x="56" y="182" font-size="19" font-style="italic" fill="#9A96A6">she/her, back row by the window</text>
 
   <g class="s" font-size="18.5" fill="#D9D3C7">
     <text x="56" y="236">Engineering student. Interested in how things work,</text>
