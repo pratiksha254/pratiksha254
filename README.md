@@ -123,7 +123,7 @@ Explore more projects and product case studies on my **[portfolio website](https
 ## 💼 Experience
 
 ### Product Research & Analysis — Paragon Technologies Inc.
-*AutoRFP Industry Project · 2025*
+*AutoRFP Industry Project · *August 2025 - November 2025*
 
 Worked on product research, industry analysis, competitive research, and identifying product improvement opportunities.
 
